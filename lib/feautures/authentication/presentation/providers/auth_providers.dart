@@ -1,0 +1,1 @@
+final authRemoteDataSourceProvider = Provider<AuthRemoteDatSource>
